@@ -25,7 +25,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/0taT1MJyfU483npm8">
+  <a href="https://share.google/PgtxN7ArHTgu9zDEq">
     <img src="https://img.shields.io/badge/GET_STARTED-00e5ff?style=for_the_badge&logo=github&labelColor=1A1A1A&color=00e5ff" alt="Get Started" />
   </a>
 </div>
@@ -151,7 +151,7 @@ Yes, if the original video is hosted in 4K or higher, our Fetcher will automatic
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/0taT1MJyfU483npm8">
+  <a href="https://share.google/PgtxN7ArHTgu9zDEq">
     <img src="https://img.shields.io/badge/TRY_NOW-00e5ff?style=for_the_badge&logo=github&labelColor=1A1A1A&color=00e5ff" alt="Try Now" />
   </a>
 </div>
